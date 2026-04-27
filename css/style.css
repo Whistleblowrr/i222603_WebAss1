@@ -1,0 +1,48 @@
+/* Basic styling for scaffold */
+:root{--bg:#f7f7f9;--accent:#0b5fff}
+html,body{height:100%;margin:0;font-family:Segoe UI,Arial,sans-serif;background:var(--bg);color:#222}
+header{padding:12px 20px;background:#fff;border-bottom:1px solid #e6e6e6}
+nav a{margin-right:12px;color:var(--accent);text-decoration:none}
+main{padding:20px}
+
+/* table styles */
+#users-table, #products-table { width:100%; border-collapse:collapse; background:#fff }
+#users-table th, #users-table td, #products-table th, #products-table td { padding:8px 10px; border:1px solid #e6e6e6; text-align:left }
+.controls { display:flex; gap:8px; align-items:center; margin-bottom:12px }
+.controls input, .controls select { padding:6px 8px; border:1px solid #ddd }
+.controls button { padding:6px 10px; background:var(--accent); color:#fff; border:none; cursor:pointer }
+button { cursor:pointer }
+
+/* notifications */
+.notification { display:flex; justify-content:space-between; align-items:center; padding:8px; background:#fff; border:1px solid #e6e6e6; margin-bottom:8px }
+.notification.read { opacity:0.6 }
+.notification .actions button{ margin-left:8px }
+
+/* dark mode */
+.dark { background:#1e1e1f; color:#ddd }
+.dark header, .dark main { background:transparent }
+
+/* Layout: sidebar + content */
+.app-shell{display:flex;min-height:100vh}
+.sidebar{width:220px;background:#0b5fff;color:#fff;padding:16px;box-sizing:border-box}
+.sidebar .brand{font-weight:700;margin-bottom:12px;cursor:pointer}
+.sidebar nav a{display:block;color:#fff;text-decoration:none;padding:8px 6px;border-radius:4px}
+.sidebar nav a:hover{background:rgba(255,255,255,0.08)}
+.content{flex:1}
+
+/* Dashboard cards */
+.cards{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0}
+.card{flex:1 1 180px;background:#fff;padding:16px;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,0.06)}
+.card h3{margin:0 0 8px;font-size:14px;color:#666}
+.card p{margin:0;font-size:20px;font-weight:700}
+
+/* Responsive */
+@media (max-width: 800px){
+	.app-shell{flex-direction:column}
+	.sidebar{width:100%;display:flex;gap:12px;align-items:center}
+	.sidebar nav{display:flex;gap:8px;overflow:auto}
+	.sidebar nav a{white-space:nowrap}
+	.cards{flex-direction:column}
+}
+
+
